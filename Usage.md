@@ -1,3 +1,5 @@
+## Modes of usage
+
 1. Direct operation mode :
    - Usage :
 

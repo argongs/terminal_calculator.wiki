@@ -5,7 +5,7 @@
     1. [Using default directory for installation](https://github.com/argongs/terminal_calculator/wiki/Installation#1-using-default-installation-directory)
     2. [Using directory of choice for installation](https://github.com/argongs/terminal_calculator/wiki/Installation#2-using-directory-of-your-choice)
   * [Verifying installation](https://github.com/argongs/terminal_calculator/wiki/Installation#verifying-installation)
-- [Removal/Uninstallation of the terminal_calculator]()  
+- [Removal/Uninstallation of the terminal_calculator](https://github.com/argongs/terminal_calculator/wiki/Uninstallation)  
 - [Usage]()
   * [Modes]()
   * [Points to keep in mind]()

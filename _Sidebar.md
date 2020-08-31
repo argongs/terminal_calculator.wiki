@@ -7,4 +7,4 @@
   * [Verifying installation](https://github.com/argongs/terminal_calculator/wiki/Installation#verifying-installation)
 - [Removal/Uninstallation of the terminal_calculator](https://github.com/argongs/terminal_calculator/wiki/Uninstallation)  
 - [Modes of usage](https://github.com/argongs/terminal_calculator/wiki/Modes-of-usage)
-- [Points to keep in mind]()
+- [Points to keep in mind](https://github.com/argongs/terminal_calculator/wiki/Points-to-keep-in-mind)

@@ -1,4 +1,4 @@
-- [Introduction]()
+- [Home](https://github.com/argongs/terminal_calculator/wiki)
 - [Installation]()
   * [Using default directory for installation]()
   * [Using directory of choice for installation]()

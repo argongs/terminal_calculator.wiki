@@ -1,0 +1,8 @@
+- [Introduction]()
+- [Installation]()
+  * [Using default directory for installation]()
+  * [Using directory of choice for installation]()
+  * [Removal/Uninstallation of the terminal_calculator]()
+- [Usage]()
+  * [Modes]()
+  * [Points to keep in mind]()

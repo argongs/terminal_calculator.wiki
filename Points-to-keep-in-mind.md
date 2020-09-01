@@ -1,4 +1,4 @@
-1. Parenthesis is allowed, but only in the expression mode. Use it as much as you want in that mode. However enclose the expression in quotes i.e. `''`, whenever you wish to make use of the parenthesis.
+1. Parenthesis is allowed, but only in the [expression mode](https://github.com/argongs/terminal_calculator/wiki/Modes-of-usage/_edit#2-expression-mode-). Use it as much as you want in that mode. However enclose the expression in quotes i.e. `''`, whenever you wish to make use of the parenthesis.
      * Correct usage - 
        - `$ compute '(1+2)'` 
        - `$ compute '(1+2)*3'`
@@ -9,7 +9,7 @@
 2. The operators are evaluated according to the following precedence rule (high to low):
    > Parenthesis \> Exponential \> Division \> Multiplication \> Addition \> Subtraction
 
-3. Euler's constant and Pi are available in ready to use format. Euler's constant can be used by making use of `e` and Pi can be used by making use of `pi` in the expression as well as direct operation mode.
+3. Euler's constant and Pi are available in ready to use format. Euler's constant can be used by making use of `e` and Pi can be used by making use of `pi` in the expression as well as [direct operation mode](https://github.com/argongs/terminal_calculator/wiki/Modes-of-usage/_edit#1-direct-operation-mode-).
    - In expression mode :
      * `$ compute pi+e`
      * `$ compute '(e+pi)*90'`
@@ -46,9 +46,9 @@
         - `compute log10(100)`
         - `compute log2(1024)/loge(e^2)`
    
-   Note that the trigonometric functions treat the unit of the input angles as 'radians'.
+   Note that the trigonometric functions treat the unit of the input angles as 'radians' by default. If you wish to change the unit to 'degrees', then add a `-d` option prior to your expression.
    
-6. White spaces are now allowed in the expression mode. However you need to enclose the expression inside the quotes i.e. `''`, if you wish to use white spaces in your expression. Otherwise in the absence of these characters, error will occur. Keep that in mind and then you are free to use as much spaces as you wish in your expressions. See the examples below :
+6. White spaces are allowed in the expression mode. However you need to enclose the expression inside the quotes i.e. `''`, if you wish to use white spaces in your expression. Otherwise in the absence of these characters, error will occur. Keep that in mind and then you are free to use as much spaces as you wish in your expressions. See the examples below :
    - Correct usage :
      * `$ compute '4 + 6'`
      * `$ compute '1 + 2 * 3'`

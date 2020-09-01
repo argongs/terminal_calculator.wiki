@@ -7,4 +7,7 @@
   * [Verifying installation](https://github.com/argongs/terminal_calculator/wiki/Installation#verifying-installation)
 - [Removal/Uninstallation of the terminal_calculator](https://github.com/argongs/terminal_calculator/wiki/Uninstallation)  
 - [Modes of usage](https://github.com/argongs/terminal_calculator/wiki/Modes-of-usage)
+  1. [Direct operation mode](https://github.com/argongs/terminal_calculator/wiki/Modes-of-usage#1-direct-operation-mode-)
+  2. [Expression mode](https://github.com/argongs/terminal_calculator/wiki/Modes-of-usage#2-expression-mode-)
+  3. [Information mode](https://github.com/argongs/terminal_calculator/wiki/Modes-of-usage#3-information-mode-)
 - [Points to keep in mind](https://github.com/argongs/terminal_calculator/wiki/Points-to-keep-in-mind)

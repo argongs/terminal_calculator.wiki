@@ -17,11 +17,12 @@
 ### 2. Expression mode :
    - Usage :
      
-     `$compute MODE EXPRESSION`
+     `$compute ANGLE_UNIT EXPRESSION`
 
-   - `MODE`
-     * `-d` enable degree mode
-     * This option will force the program to change the unit of the input given to the trigonometric functions to 'degrees'. Otherwise the default unit is 'radians' for the input of trigonometric functions.
+   - `ANGLE_UNIT`
+     * `-d` set 'degree' as the unit of the input given to the trigonometric functions
+     * `-r` set 'radian' as the unit of the input given to the trigonometric functions
+     * This option will allow toggling of the unit of the input given to the trigonometric functions. Note that the default unit is 'radians' for the input of trigonometric functions. Hence, using `-r` option or keeping `ANGLE_UNIT` blank will set the unit to 'radians'. However, to change the unit to 'degrees', `-d` option is necessary.
 
    - `EXPRESSION`
      * Any mathematical expression that can be created by using the supported operators.

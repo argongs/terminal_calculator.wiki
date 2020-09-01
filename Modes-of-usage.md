@@ -1,4 +1,4 @@
-1. Direct operation mode :
+### 1. Direct operation mode :
    - Usage :
 
      `$ compute OPTIONS INPUT`
@@ -14,7 +14,7 @@
      * `$ compute -a 1 -2.3 3.45 -4.567 # equivalent to 1.1-2.3+3.45-4.567`
      * `$ compute -m 1 -2.3 4.5 # equivalent to 1*(-2.3)*4.5`
 
-2. Expression mode :
+### 2. Expression mode :
    - Usage :
      
      `$compute MODE EXPRESSION`
@@ -33,7 +33,7 @@
      * `$ compute -d 'cos(45)' #equivalent to cos(45 degrees)`
      * `$ compute 'cos(45)' #equivalent to cos(45 radians)`
 
-3. Information mode :
+### 3. Information mode :
    - Usage :
      
      `$compute ABOUT`

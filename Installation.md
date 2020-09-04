@@ -36,7 +36,7 @@ If you cannot perform installation due to lack of write access or other access r
 
 1. First of all select a directory where you would wish to perform installation. Make sure that you have write access for that directory. Let the address to that directory be `address/to/that/directory`
 
-2. Now add `address/to/that/directory` to the `PATH` environment variable, if it isn't already present over there. If you don't know how to add a variable to the `PATH` environment variable, then head towards [this]() page to understand how to do it.
+2. Now add `address/to/that/directory` to the `PATH` environment variable, if it isn't already present over there. If you don't know how to add a variable to the `PATH` environment variable, then head towards [this](https://unix.stackexchange.com/questions/26047/how-to-correctly-add-a-path-to-path) page to understand how to do it.
 
 3. Once you've added the `address/to/that/directory` to your `PATH` environment variable, then redirect your terminal towards terminal_calculator. To do so, let's assume that the address to terminal_calculator directory is 'address/to/terminal_calculator'. Now simply make use of the `cd` command to point your terminal to that directory in the following manner:
    * `$ cd address/of/terminal_calculator`

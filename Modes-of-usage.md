@@ -26,7 +26,7 @@
 
    - `EXPRESSION`
      * Any mathematical expression that can be created by using the supported operators.
-     * The supported operators are : `+ - \* / ^`
+     * The supported operators are : `+ - * / ^`
 
    - Examples :
      * `$ compute 1+2`
